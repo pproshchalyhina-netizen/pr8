@@ -1,0 +1,22 @@
+<Page
+    x:Class="ClothingCatalog.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel>
+        <TextBox x:Name="BrandBox" PlaceholderText="Brand"/>
+        <TextBox x:Name="ModelBox" PlaceholderText="Model"/>
+        <TextBox x:Name="SizeBox" PlaceholderText="Size"/>
+        <TextBox x:Name="ColorBox" PlaceholderText="Color"/>
+
+        <Button Content="Add" Click="OnAddClick"/>
+
+        <ListView ItemsSource="{Binding Items}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Brand}" />
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </StackPanel>
+</Page>
